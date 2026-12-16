@@ -8,7 +8,7 @@
         android:allowBackup="true"
         android:label="TV Arcade"
         android:hardwareAccelerated="true"
-        android:theme="@style/Theme.AppCompat.NoActionBar">
+        android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
 
         <activity
             android:name=".MainActivity"
